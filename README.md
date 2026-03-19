@@ -60,7 +60,7 @@ Failover Region (Standby)
 ---
 
 ## Project Structure
-
+```
 .
 ├── app/
 │   └── user-data.sh
@@ -81,7 +81,7 @@ Failover Region (Standby)
             ├── main.tf
             ├── variables.tf
             └── outputs.tf
-
+```
 ---
 
 ## Deployment (Phase 1)
