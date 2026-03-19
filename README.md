@@ -31,7 +31,7 @@ The goal is to simulate a **production-grade disaster recovery (DR) and high ava
 ---
 
 ## Architecture (Target Design)
-
+```
 Users  
 ↓  
 Route 53 (Failover Routing)  
@@ -45,7 +45,7 @@ Failover Region (Standby)
 ├── Application Load Balancer  
 ├── Standby App Instances  
 └── Replicated Database  
-
+```
 ---
 
 ## Tech Stack
